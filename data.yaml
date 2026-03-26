@@ -1,0 +1,23 @@
+# YOLOv11 Dataset Configuration for PKLot
+
+# Path to the dataset (relative to this file)
+path: ./PKLot
+
+# Training images and labels
+train: train/images
+val: valid/images
+test: test/images
+
+# Number of classes
+nc: 2
+
+# Class names
+names:
+  0: empty
+  1: occupied
+
+# Optional: Dataset information
+# PKLot dataset details:
+# - Total images: 12,416
+# - Parking lots: PUCPR, UFPR04, UFPR05
+# - Weather conditions: sunny, cloudy, rainy
